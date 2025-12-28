@@ -800,7 +800,7 @@ export function ProductList() {
             {products.map((product) => (
               <div
                 key={product.id}
-                className="flex-none w-[250px] md:w-[300px] snap-start"
+                className="flex-none w-[290px] md:w-[300px] snap-start"
               >
                 <ProductCard product={product} />
               </div>
